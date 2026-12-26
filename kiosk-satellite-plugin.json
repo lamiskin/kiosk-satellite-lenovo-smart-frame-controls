@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "lenovo-smart-frame-controls",
   "name": "Lenovo Smart Frame Controls",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "apiVersion": 1,
   "minAndroidSdk": 24,
   "minAppVersion": "2026.12.36",
@@ -10,6 +10,7 @@
   "description": "Makes the front buttons, button lights and wave gestures of the Lenovo Smart Frame CD-3L501F work in Kiosk Satellite.",
   "author": "Lenovo Smart Frame Controls contributors",
   "license": "Apache-2.0",
+  "icon": "icon.png",
   "capabilities": [
     "host.read",
     "host.control"

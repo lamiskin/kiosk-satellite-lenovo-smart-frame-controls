@@ -92,6 +92,8 @@ def main():
             add(archive, 'kiosk-satellite-plugin.json', manifest_bytes)
             add(archive, 'plugin.jar', plugin_jar.read_bytes())
             add(archive, 'LICENSE', (ROOT / 'LICENSE').read_bytes())
+            icon = f"assets/{manifest['icon']}"
+            add(archive, icon, (ROOT / icon).read_bytes())
     digest = hashlib.sha256(package.read_bytes()).hexdigest()
     package.with_suffix('.zip.sha256').write_text(f'{digest}  {package.name}\n')
     (dist / 'kiosk-satellite-plugin.json').write_bytes(manifest_bytes)

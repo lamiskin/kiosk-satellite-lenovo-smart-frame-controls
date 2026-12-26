@@ -20,6 +20,7 @@ Check logs before you post them, and remove serial numbers, network addresses an
 | `src/io/github/lamiskin/lenovosmartframecontrols/LenovoSmartFrameControlsPlugin.java` | Buttons, waves, settings and light timing |
 | `src/io/github/lamiskin/lenovosmartframecontrols/ButtonLights.java` | Calls to the frame's light service |
 | `kiosk-satellite-plugin.json` | Name, version, settings and capabilities |
+| `assets/` | Plugin icon: `icon.png` is packaged, `icon.svg` is its source |
 | `stubs/` | Stand-ins for Android and SDK classes, for compiling and testing |
 | `tests/` | Tests that run without a frame |
 | `tools/` | Build and test scripts |
