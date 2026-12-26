@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- The README now explains how to install from Community Plugins. The plugin works the same as 1.0.2.
+
 ## 1.0.2
 
 - Added a plugin icon.
