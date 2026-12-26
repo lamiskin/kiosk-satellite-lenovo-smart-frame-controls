@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "lenovo-smart-frame-controls",
+  "name": "Lenovo Smart Frame Controls",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "minAndroidSdk": 24,
+  "minAppVersion": "2026.12.36",
+  "entryClass": "io.github.lamiskin.lenovosmartframecontrols.LenovoSmartFrameControlsPlugin",
+  "description": "Makes the front buttons, button lights and wave gestures of the Lenovo Smart Frame CD-3L501F work in Kiosk Satellite.",
+  "author": "Lenovo Smart Frame Controls contributors",
+  "license": "Apache-2.0",
+  "capabilities": [
+    "host.read",
+    "host.control"
+  ],
+  "settings": [
+    {
+      "key": "lightSeconds",
+      "type": "number",
+      "title": "Button light time",
+      "default": 5,
+      "min": 1,
+      "max": 30,
+      "step": 1,
+      "unit": "s",
+      "description": "How long the button lights stay on after a touch or wave."
+    },
+    {
+      "key": "lightOnApproach",
+      "type": "boolean",
+      "title": "Light up when a hand is near",
+      "default": true,
+      "description": "Needs proximity detection turned on in Kiosk Satellite."
+    },
+    {
+      "key": "swapWaves",
+      "type": "boolean",
+      "title": "Swap left and right waves",
+      "default": false,
+      "description": "Turn on if waves change photos in the wrong direction."
+    }
+  ],
+  "triggers": [
+    {
+      "id": "waveUp",
+      "title": "Wave up"
+    },
+    {
+      "id": "waveDown",
+      "title": "Wave down"
+    }
+  ]
+}
