@@ -67,10 +67,9 @@ Tried on one frame, with firmware `LenovoCD-3L501F_ROW_220127` and Kiosk Satelli
 
 | Feature | Status |
 | --- | --- |
-| Left and right waves, ★, + and − | Works |
+| Waves in all four directions, ★, + and − | Works |
 | Lights on, and off again after 5 seconds | Works |
 | Starting by itself after a restart | Works |
-| Actions assigned to up and down waves | Automated test only |
 | Swapping left and right | Automated test only |
 | Lighting up when a hand is near | Automated test only |
 | Other firmware versions or frame models | Not tested |

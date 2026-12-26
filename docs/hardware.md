@@ -16,7 +16,7 @@ The frame reports both as ordinary Linux input events, with or without Lenovo's 
 | Wave up | `gesture` | 250 | `KEY_GESTURE_DIR_DOWN` | not recorded |
 | Wave down | `gesture` | 249 | `KEY_GESTURE_DIR_UP` | not recorded |
 
-The sensor's up and down appear to be swapped, so the plugin reverses them. That comes from an existing key mapping on the test frame. If yours behaves the other way round, please open an issue.
+The sensor's up and down are swapped on the test frame, so the plugin reverses them. If yours behaves the other way round, please open an issue.
 
 Kiosk Satellite passes these on as `device.key` events. The plugin matches **scan codes**, because the wave and ★ key codes are not standard Android ones. `KEY_GESTURE_DIR_FORWARD` (253) and `KEY_GESTURE_DIR_BACK` (254) also exist but are not used.
 
