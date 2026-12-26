@@ -2,7 +2,6 @@
 
 A [Kiosk Satellite](https://kiosksatellite.com) plugin that makes the front buttons, button lights and wave gestures of the **Lenovo Smart Frame CD-3L501F** work again after Lenovo's own app is replaced.
 
-> [!IMPORTANT]
 > **This project is AI-generated.** An AI assistant wrote the code, tests and documentation, directed by a person who tried the plugin on one real frame. Nobody has independently reviewed the code. Read it before you rely on it, and use it at your own risk.
 
 ## What it does

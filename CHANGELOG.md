@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Fixed how the AI notice in the README looks inside Kiosk Satellite. The plugin works the same as 1.0.0.
+
 ## 1.0.0
 
 First public version.
