@@ -28,11 +28,15 @@ If your frame still runs Lenovo's app, start with [Setting up the frame](docs/fr
 
 ## Installation
 
-### With the button
+### Community Plugins (Recommended)
+
+Lenovo Smart Frame Controls is listed in [Community Plugins](https://kiosksatellite.com/plugins/). Use the button below to open it in your Kiosk Satellite and install it.
 
 [![Install in Kiosk Satellite](https://kiosksatellite.com/img/badges/plugin-add.svg)](https://kiosksatellite.com/redirect/plugin/?repository=lamiskin/kiosk-satellite-lenovo-smart-frame-controls)
 
 First turn on **Settings > Plugin Manager > Enable Plugins** in Kiosk Satellite. The button then opens the plugin there. Review it, choose **Trust and install**, then turn it on in the list. New plugins start switched off.
+
+Or search for `Lenovo Smart Frame Controls` in **Settings > Plugin Manager > Browse plugins** in Kiosk Satellite.
 
 ### Manual
 
